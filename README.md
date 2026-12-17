@@ -1,6 +1,7 @@
 # NetRack 3D — Interactive 3D Network & Homelab Topology Visualizer
 
-An interactive **Three.js + React** 3D network architect, VLAN/CIDR validator, and live packet traceroute simulator built for homelabs, ICT networking labs, and infrastructure visualization.
+An interactive **Three.js + React** 3D network architect, VLAN/CIDR validator, and live packet traceroute simulator built for homelabs, ICT networking labs,
+ and infrastructure visualization.
 
 ## Features
 
